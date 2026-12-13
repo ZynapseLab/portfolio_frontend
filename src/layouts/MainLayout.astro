@@ -39,8 +39,13 @@ const metaDescription = description ?? t("meta.description");
               Zynapse Labs
             </span>
           </a>
-          <div class="flex items-center gap-4">
-            <slot name="nav-actions" />
+          <div class="flex items-center gap-1 sm:gap-4">
+            <slot name="nav-actions">
+              <a href="#interactive-projects" class="text-sm text-th-text-muted hover:text-th-primary transition-colors" aria-label={t("interactive.title")}>
+                <span class="hidden sm:inline">{t("interactive.title")}</span>
+                <span class="sm:hidden">{t("interactive.short")}</span>
+              </a>
+            </slot>
             <LanguageSwitcher lang={lang} />
             <ThemeToggle client:load lang={lang} />
           </div>
