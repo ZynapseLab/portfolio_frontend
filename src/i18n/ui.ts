@@ -25,6 +25,7 @@ export const ui = {
     "digit.loading": "Cargando el modelo…",
     "digit.running": "Reconociendo…",
     "digit.empty": "Dibuja un dígito primero.",
+    "digit.multiple": "Dibuja un solo dígito del 0 al 9",
     "digit.error": "No se pudo reconocer el dígito. Vuelve a intentarlo.",
 
     "nav.backToHome": "Volver al inicio",
@@ -166,6 +167,7 @@ export const ui = {
     "digit.loading": "Loading the model…",
     "digit.running": "Recognizing…",
     "digit.empty": "Draw a digit first.",
+    "digit.multiple": "Draw only one digit from 0 to 9.",
     "digit.error": "Could not recognize the digit. Try again.",
 
     "nav.backToHome": "Back to home",

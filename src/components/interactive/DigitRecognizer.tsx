@@ -1,8 +1,8 @@
 import { useRef, useState, type PointerEvent } from "react";
 import { useTranslations, type Lang } from "../../i18n/utils";
-import { prepareDigit } from "./prepareDigit";
+import { BRUSH_WIDTH, prepareDigit } from "./prepareDigit";
 
-type Status = "idle" | "empty" | "loading" | "running" | "error" | number;
+type Status = "idle" | "empty" | "multiple" | "loading" | "running" | "error" | number;
 type Predict = Awaited<ReturnType<typeof import("./model").loadModel>>;
 
 export default function DigitRecognizer({ lang }: { lang: Lang }) {
@@ -30,7 +30,7 @@ export default function DigitRecognizer({ lang }: { lang: Lang }) {
     if (start) ctx.moveTo(x, y);
     else ctx.moveTo(last.current.x, last.current.y);
     ctx.lineTo(x, y);
-    ctx.lineWidth = 22;
+    ctx.lineWidth = BRUSH_WIDTH;
     ctx.lineCap = "round";
     ctx.strokeStyle = "white";
     ctx.stroke();
@@ -49,6 +49,7 @@ export default function DigitRecognizer({ lang }: { lang: Lang }) {
     try {
       const pixels = prepareDigit(canvas.current!);
       if (!pixels) return setStatus("empty");
+      if (pixels === "multiple") return setStatus("multiple");
       if (!predict.current) {
         setStatus("loading");
         const { loadModel } = await import("./model");
