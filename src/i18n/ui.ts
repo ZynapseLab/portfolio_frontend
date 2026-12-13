@@ -14,6 +14,19 @@ export const ui = {
 
     // Nav & Footer
     "nav.home": "Inicio",
+    "interactive.title": "Proyectos interactivos",
+    "interactive.short": "Proyectos",
+    "digit.title": "Reconocedor de dígitos manuscritos",
+    "digit.draw": "Dibuja un solo dígito del 0 al 9 con el mouse o el dedo.",
+    "digit.privacy": "El modelo se ejecuta en tu navegador. Tu dibujo se queda en este dispositivo.",
+    "digit.run": "Reconocer",
+    "digit.clear": "Borrar",
+    "digit.result": "Predicción",
+    "digit.loading": "Cargando el modelo…",
+    "digit.running": "Reconociendo…",
+    "digit.empty": "Dibuja un dígito primero.",
+    "digit.error": "No se pudo reconocer el dígito. Vuelve a intentarlo.",
+
     "nav.backToHome": "Volver al inicio",
     "footer.rights": "Todos los derechos reservados.",
 
@@ -141,6 +154,19 @@ export const ui = {
 
     // Nav & Footer
     "nav.home": "Home",
+    "interactive.title": "Interactive Projects",
+    "interactive.short": "Projects",
+    "digit.title": "Handwritten Digit Recognizer",
+    "digit.draw": "Draw a single digit from 0 to 9 with your mouse or finger.",
+    "digit.privacy": "The model runs in your browser. Your drawing stays on this device.",
+    "digit.run": "Recognize",
+    "digit.clear": "Clear",
+    "digit.result": "Prediction",
+    "digit.loading": "Loading the model…",
+    "digit.running": "Recognizing…",
+    "digit.empty": "Draw a digit first.",
+    "digit.error": "Could not recognize the digit. Try again.",
+
     "nav.backToHome": "Back to home",
     "footer.rights": "All rights reserved.",
 

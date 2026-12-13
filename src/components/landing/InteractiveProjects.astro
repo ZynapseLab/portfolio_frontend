@@ -1,0 +1,20 @@
+---
+import { useTranslations, type Lang } from "../../i18n/utils";
+import DigitRecognizer from "../interactive/DigitRecognizer";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<section id="interactive-projects" class="scroll-mt-16 py-12 sm:py-24 px-4">
+  <h2 class="text-center text-3xl font-bold tracking-tight text-th-text sm:text-4xl">
+    {t("interactive.title")}
+  </h2>
+  <div class="mx-auto mt-10 max-w-4xl space-y-8">
+    <DigitRecognizer lang={lang} client:visible />
+  </div>
+</section>
