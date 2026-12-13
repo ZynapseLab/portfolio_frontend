@@ -31,11 +31,24 @@ const isJonathan = developer === "jonathan";
     links={data?.hero.links}
     lang="en"
   />
-  {isJonathan && <ProjectsSection projects={data?.projects} lang="en" caseStudies />}
-  <SkillsSection skills={data?.skills} />
+  {isJonathan ? (
+    <>
+      <ProjectsSection projects={data?.projects} lang="en" caseStudies />
+      <InteractiveProjects lang="en" />
+    </>
+  ) : (
+    <SkillsSection skills={data?.skills} />
+  )}
   <ExperienceSection experiences={data?.experiences} lang="en" />
-  {!isJonathan && <ProjectsSection projects={data?.projects} lang="en" />}
-  <StackSection stack={data?.stack} lang="en" />
-  {isJonathan && <InteractiveProjects lang="en" />}
+  {isJonathan ? (
+    <SkillsSection skills={data?.skills}>
+      <StackSection stack={data?.stack} lang="en" nested />
+    </SkillsSection>
+  ) : (
+    <>
+      <ProjectsSection projects={data?.projects} lang="en" />
+      <StackSection stack={data?.stack} lang="en" />
+    </>
+  )}
   <ChatWidget client:idle scope={developer} lang="en" />
 </PortfolioLayout>
