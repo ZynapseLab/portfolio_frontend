@@ -165,50 +165,70 @@
   "projects": [
     {
       "title": {
-        "es": "Arquitecturas de Agentes Empresariales",
-        "en": "Enterprise Agent Architectures"
+        "es": "Digitización de facturas de servicios públicos",
+        "en": "Utility bill digitization"
       },
       "description": {
-        "es": "Diseño e implementación de sistemas de IA basados en flujos de trabajo multi-agente con LangGraph. Incluye orquestación de tareas, ejecución de herramientas, integración de APIs, gestión de contexto y memoria de agentes con estado.",
-        "en": "Design and implementation of AI systems based on multi-agent workflows using LangGraph. Includes task orchestration, tool execution, API integrations, context management, and stateful agent memory."
+        "es": "Antes transcribíamos a mano facturas de cientos de prestadores, cada uno con etiquetas y formatos distintos. En equipo creamos un flujo de agentes que extrae y valida los datos. Solo los campos dudosos pasan a revisión humana.",
+        "en": "We used to enter bills by hand for hundreds of utility providers, each with different labels and layouts. Our team built a workflow of agents that extract and validate the data. Only uncertain fields need human review."
       },
-      "tags": [
-        "LangGraph",
-        "Multi-agent",
-        "LLMs",
-        "APIs"
-      ]
+      "metrics": [
+        {
+          "value": {
+            "es": "99 %",
+            "en": "99%"
+          },
+          "label": {
+            "es": "de acierto en los campos guardados automáticamente",
+            "en": "accuracy on automatically saved fields"
+          }
+        },
+        {
+          "value": {
+            "es": "USD 0,001",
+            "en": "USD 0.001"
+          },
+          "label": {
+            "es": "por factura en promedio",
+            "en": "per bill on average"
+          }
+        }
+      ],
+      "imageUrl": "/images/projects/invoices.svg",
+      "imageAlt": {
+        "es": "Ilustración de una factura convertida en una tabla de datos validados",
+        "en": "Illustration of a bill turned into a table of validated data"
+      }
     },
     {
       "title": {
-        "es": "Sistemas RAG",
-        "en": "RAG Systems"
+        "es": "Clasificación de correos con facturas",
+        "en": "Invoice email classification"
       },
       "description": {
-        "es": "Recuperación basada en vectores, inyección de contexto en prompts de LLM, almacenamiento de memoria persistente con Redis y MongoDB, diseño de bases de conocimiento estructuradas y generación controlada de respuestas.",
-        "en": "Vector-based retrieval, context injection into LLM prompts, persistent memory storage using Redis and MongoDB, structured knowledge base design, and controlled response generation to reduce hallucinations."
+        "es": "Antes se revisaba cada correo a mano para identificar las facturas. Aprendí LangGraph sobre la marcha y entregué la primera versión del clasificador en TypeScript en un mes. Ahora una persona solo revisa los casos dudosos.",
+        "en": "Someone used to check every email for invoices. I learned LangGraph as I went and delivered the first version of the classifier in TypeScript in a month. Now only ambiguous emails need human review."
       },
-      "tags": [
-        "RAG",
-        "Embeddings",
-        "Redis",
-        "MongoDB"
-      ]
+      "imageUrl": "/images/projects/inbox.svg",
+      "imageAlt": {
+        "es": "Ilustración de correos clasificados en distintas bandejas",
+        "en": "Illustration of emails sorted into different inboxes"
+      }
     },
     {
       "title": {
-        "es": "Automatización de Procesos de Negocio",
-        "en": "Business Process Automation"
+        "es": "Asistente interno para consultas y acciones",
+        "en": "Internal assistant for queries and actions"
       },
       "description": {
-        "es": "Automatización de flujos de trabajo internos, integración con bases de datos y APIs corporativas, soporte en procesos de toma de decisiones y reducción de carga operativa manual.",
-        "en": "Automating internal workflows, integrating with databases and corporate APIs, supporting decision-making processes, and reducing manual operational overhead."
+        "es": "Para responder a una solicitud había que consultar bases de datos, buscar documentos y redactar correos por separado. Creamos un asistente que reúne esas tareas en una conversación. Según lo que se le pida, ejecuta consultas SQL, busca en documentos o envía correos.",
+        "en": "Staff used to query databases, search documents and write emails in separate tools. We built an assistant that handles these tasks in one conversation. Depending on the request, it runs SQL queries, searches documents or sends emails."
       },
-      "tags": [
-        "Automation",
-        "APIs",
-        "Node.js"
-      ]
+      "imageUrl": "/images/projects/assistant.svg",
+      "imageAlt": {
+        "es": "Ilustración de un asistente conectado a una base de datos, documentos y correo",
+        "en": "Illustration of an assistant connected to a database, documents, and email"
+      }
     }
   ],
   "skills": [

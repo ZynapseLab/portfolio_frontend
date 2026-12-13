@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+<!-- Lucide icons, see LICENSE.txt -->
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#103354"/><stop offset=".52" stop-color="#0c1832"/><stop offset="1" stop-color="#31245c"/></linearGradient>
+ <pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#a5b4fc" opacity=".2"/></pattern>
+</defs>
+<path fill="url(#bg)" d="M0 0h480v270H0z"/><path fill="url(#p)" d="M0 0h480v270H0z"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" stroke="#818cf8">
+<path d="M182 135h97m-12-12 12 12-12 12" /><g transform="translate(40 51) scale(7)" stroke="#67e8f9" stroke-width="1.6"><path d="M13 16H8" />
+  <path d="M14 8H8" />
+  <path d="M16 12H8" />
+  <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" /></g><rect x="286" y="77" width="132" height="116" rx="16" fill="#102345" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="2"/><path stroke="#c4b5fd" stroke-width="8" d="M308 103h51"/><g transform="translate(377.8 89.8) scale(1.1)" stroke="#5eead4" stroke-width="1.6"><path d="M20 6 9 17l-5-5" /></g><path stroke="#c4b5fd" stroke-width="8" d="M308 135h37"/><g transform="translate(377.8 121.8) scale(1.1)" stroke="#5eead4" stroke-width="1.6"><path d="M20 6 9 17l-5-5" /></g><path stroke="#c4b5fd" stroke-width="8" d="M308 167h58"/><g transform="translate(377.8 153.8) scale(1.1)" stroke="#5eead4" stroke-width="1.6"><path d="M20 6 9 17l-5-5" /></g></g></svg>
