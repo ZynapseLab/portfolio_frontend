@@ -5,6 +5,7 @@ import SkillsSection from "../../components/portfolio/SkillsSection.astro";
 import ExperienceSection from "../../components/portfolio/ExperienceSection.astro";
 import ProjectsSection from "../../components/portfolio/ProjectsSection.astro";
 import StackSection from "../../components/portfolio/StackSection.astro";
+import InteractiveProjects from "../../components/landing/InteractiveProjects.astro";
 import ChatWidget from "../../components/chat/ChatWidget";
 import { getDeveloperData } from "../../data";
 
@@ -18,6 +19,7 @@ export function getStaticPaths() {
 const { developer } = Astro.params;
 const data = getDeveloperData(developer, "en");
 const displayName = data?.hero.name ?? developer.charAt(0).toUpperCase() + developer.slice(1);
+const isJonathan = developer === "jonathan";
 ---
 
 <PortfolioLayout developer={developer} title={`${displayName} — Portfolio`} lang="en">
@@ -29,9 +31,11 @@ const displayName = data?.hero.name ?? developer.charAt(0).toUpperCase() + devel
     links={data?.hero.links}
     lang="en"
   />
+  {isJonathan && <ProjectsSection projects={data?.projects} lang="en" caseStudies />}
   <SkillsSection skills={data?.skills} />
   <ExperienceSection experiences={data?.experiences} lang="en" />
-  <ProjectsSection projects={data?.projects} lang="en" />
+  {!isJonathan && <ProjectsSection projects={data?.projects} lang="en" />}
   <StackSection stack={data?.stack} lang="en" />
+  {isJonathan && <InteractiveProjects lang="en" />}
   <ChatWidget client:idle scope={developer} lang="en" />
 </PortfolioLayout>

@@ -5,7 +5,20 @@ import pabloData from "./developers/pablo.json";
 
 type I18nField = { es: string; en: string };
 
-const developers: Record<string, typeof jonathanData> = {
+type RawProject = {
+  title: I18nField;
+  description: I18nField;
+  metrics?: { value: I18nField; label: I18nField }[];
+  imageUrl?: string;
+  imageAlt?: I18nField;
+  tags?: string[];
+};
+
+type RawDeveloper = Omit<typeof jonathanData, "projects"> & {
+  projects: RawProject[];
+};
+
+const developers: Record<string, RawDeveloper> = {
   jonathan: jonathanData,
   pablo: pabloData,
 };
@@ -36,6 +49,12 @@ export function getDeveloperData(slug: string, lang: Lang) {
     projects: raw.projects.map((proj) => ({
       title: resolve(proj.title, lang),
       description: resolve(proj.description, lang),
+      metrics: proj.metrics?.map((metric) => ({
+        value: resolve(metric.value, lang),
+        label: resolve(metric.label, lang),
+      })),
+      imageUrl: proj.imageUrl,
+      imageAlt: proj.imageAlt ? resolve(proj.imageAlt, lang) : undefined,
       tags: proj.tags,
     })),
     skills: raw.skills.map((skill) => ({

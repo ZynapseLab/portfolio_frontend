@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+<!-- Lucide icons, see LICENSE.txt -->
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#103354"/><stop offset=".52" stop-color="#0c1832"/><stop offset="1" stop-color="#31245c"/></linearGradient>
+ <pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#a5b4fc" opacity=".2"/></pattern>
+</defs>
+<path fill="url(#bg)" d="M0 0h480v270H0z"/><path fill="url(#p)" d="M0 0h480v270H0z"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" stroke="#818cf8">
+<path d="M176 135h41q18 0 18-18V97q0-18 18-18h50m-86 56q18 0 18 18v20q0 18 18 18h50"/><rect x="59" y="77" width="132" height="116" rx="16" fill="#102345" stroke="#67e8f9" stroke-opacity=".55" stroke-width="2"/><g transform="translate(77 87) scale(4)" stroke="#67e8f9" stroke-width="1.6"><path d="M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8" />
+  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+  <path d="m16 19 2 2 4-4" /></g><rect x="303" y="35" width="104" height="88" rx="16" fill="#102345" stroke="#5eead4" stroke-opacity=".55" stroke-width="2"/><g transform="translate(322.6 46.6) scale(2.7)" stroke="#5eead4" stroke-width="1.6"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12" />
+  <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11" /></g><rect x="303" y="147" width="104" height="88" rx="16" fill="#102345" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="2"/><g transform="translate(322.6 158.6) scale(2.7)" stroke="#c4b5fd" stroke-width="1.6"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12" />
+  <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11" /></g></g></svg>

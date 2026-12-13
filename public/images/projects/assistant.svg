@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+<!-- Lucide icons, see LICENSE.txt -->
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#103354"/><stop offset=".52" stop-color="#0c1832"/><stop offset="1" stop-color="#31245c"/></linearGradient>
+ <pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#a5b4fc" opacity=".2"/></pattern>
+</defs>
+<path fill="url(#bg)" d="M0 0h480v270H0z"/><path fill="url(#p)" d="M0 0h480v270H0z"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" stroke="#818cf8">
+<path d="M116 135h235M240 135l78-70M240 135l78 70"/><rect x="45" y="94" width="90" height="82" rx="16" fill="#102345" stroke="#5eead4" stroke-opacity=".55" stroke-width="2"/><g transform="translate(62.4 107.4) scale(2.3)" stroke="#5eead4" stroke-width="1.6"><ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+  <path d="M3 12a9 3 0 0 0 18 0" /></g><rect x="305" y="30" width="90" height="82" rx="16" fill="#102345" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="2"/><g transform="translate(322.4 43.4) scale(2.3)" stroke="#c4b5fd" stroke-width="1.6"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></g><rect x="305" y="158" width="90" height="82" rx="16" fill="#102345" stroke="#c4b5fd" stroke-opacity=".55" stroke-width="2"/><g transform="translate(322.4 171.4) scale(2.3)" stroke="#c4b5fd" stroke-width="1.6"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" /></g><circle cx="227" cy="135" r="63" fill="#102345" stroke="#22d3ee"/><g transform="translate(179 87) scale(4)" stroke="#67e8f9" stroke-width="1.6"><path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" /></g></g></svg>
