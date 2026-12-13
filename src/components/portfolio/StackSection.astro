@@ -14,16 +14,19 @@ interface StackCategory {
 interface Props {
   stack?: StackCategory[];
   lang?: Lang;
+  nested?: boolean;
 }
 
-const { stack = [], lang = "es" } = Astro.props;
+const { stack = [], lang = "es", nested = false } = Astro.props;
 const t = useTranslations(lang);
+const Heading = nested ? "h3" : "h2";
+const Category = nested ? "h4" : "h3";
 ---
 
-<section>
-  <h2 class="text-2xl font-bold text-th-text">
+<section class:list={{ "mt-12": nested }}>
+  <Heading class:list={[nested ? "text-xl" : "text-2xl", "font-bold text-th-text"]}>
     {t("portfolio.stack")}
-  </h2>
+  </Heading>
   <div class="mt-1 h-1 w-12 rounded-full bg-gradient-to-r from-primary-500 to-accent-500"></div>
 
   <div class="mt-8 space-y-8">
@@ -33,9 +36,9 @@ const t = useTranslations(lang);
       { category: t("portfolio.stack.tools"), items: Array.from({ length: 4 }, () => ({ name: "" })) },
     ]).map((group) => (
       <div>
-        <h3 class="mb-4 text-sm font-semibold uppercase tracking-widest text-th-text-faint">
+        <Category class="mb-4 text-sm font-semibold uppercase tracking-widest text-th-text-faint">
           {group.category}
-        </h3>
+        </Category>
         <div class="flex flex-wrap gap-3">
           {group.items.map((item) => (
             <div class="flex items-center gap-2.5 rounded-xl border border-th-border bg-th-bg-card px-4 py-2.5 transition-all hover:border-th-border-strong">
